@@ -1,0 +1,15 @@
+{
+  "name": "lab3-toddler-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "لعب وتعلم: تطبيق لعب وتعليم للأطفال أقل من ٣ سنين، يعمل بدون إنترنت.",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs 8080",
+    "icons": "python3 tools/make_icons.py",
+    "check": "node tools/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
