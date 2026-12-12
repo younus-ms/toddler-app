@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#fff7ec">
+<meta name="description" content="لعب وتعلم: تطبيق تعليمي بسيط للأطفال أقل من ٣ سنين، يعمل بدون إنترنت.">
+<title>لعب وتعلم</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<div id="errbar" role="alert" hidden></div>
+<div id="app" aria-live="polite"></div>
+<noscript><p style="padding:24px;font:20px/1.6 sans-serif">هذا التطبيق يحتاج تشغيل JavaScript.</p></noscript>
+
+<!-- Core -->
+<script src="src/i18n.js"></script>
+<script src="src/store.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/speech.js"></script>
+<script src="src/icons.js"></script>
+<script src="src/icons-words.js"></script>
+<script src="src/ui.js"></script>
+<!-- Data -->
+<script src="src/data/words.js"></script>
+<script src="src/data/animals.js"></script>
+<script src="src/data/songs.js"></script>
+<script src="src/data/stories.js"></script>
+<!-- Sections -->
+<script src="src/sections/bubbles.js"></script>
+<script src="src/sections/animals.js"></script>
+<script src="src/sections/colors.js"></script>
+<script src="src/sections/songs.js"></script>
+<script src="src/sections/stories.js"></script>
+<script src="src/sections/words.js"></script>
+<!-- Parent area and shell -->
+<script src="src/parent/parent.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
