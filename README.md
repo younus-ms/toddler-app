@@ -44,7 +44,7 @@ npm run check                   # فحص
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/1r6wgDd2W85mY1ZKUkaiFm59mE9ezNMmh
+Packaged builds and binaries are available from the project owner.
 
 - `play-and-learn-v1.0.0.zip` نسخة كاملة
 
@@ -90,6 +90,6 @@ Not tested:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/1r6wgDd2W85mY1ZKUkaiFm59mE9ezNMmh
+Packaged builds and binaries are available from the project owner.
 
 - `play-and-learn-v1.0.0.zip`: the full build
