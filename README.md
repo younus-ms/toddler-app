@@ -1,95 +1,88 @@
-# تطبيق تعليمي للأطفال تحت ثلاث سنوات / Toddler App
+<div dir="rtl">
 
-![screenshot](docs/screenshot.png)
+# تطبيق تعليمي للأطفال تحت ثلاث سنوات
+
+</div>
+
+# Toddler App
+
+> **ألعاب تعليمية بسيطة للأطفال أقل من ثلاث سنوات، بدون إنترنت.**
+>
+> Simple learning games for children under three, offline.
+
+<div dir="rtl">
+
+## عن المشروع
+
+تطبيق ويب تعليمي للأطفال أقل من ثلاث سنوات: فقاعات ونغمات، أصوات الحيوانات، ألوان وأشكال، أغاني وحركة، قصص الروتين، وكلماتي الأولى. واجهة كبيرة وبسيطة وأصوات، وشغّال في المتصفح بدون سيرفر وبدون حساب. موجّه للأهل اللي عايزين وقت شاشة هادئ ومفيد لطفل صغير.
+
+</div>
+
+## About
+
+A learning web app for children under three: bubbles and tones, animal sounds, colours and shapes, songs and movement, routine stories, and first words. Large simple interface with sound, running in the browser with no server and no account. For parents who want calm, useful screen time for a small child.
+
+<div dir="rtl">
+
+## لقطات من التطبيق
+
+</div>
+
+<table>
+<tr><td align="center"><img src="docs/screenshots/01-home.png" width="440" alt="Home"><br><sub>شاشة البداية · Home</sub></td><td align="center"><img src="docs/screenshots/02-bubbles.png" width="440" alt="Bubbles and tones"><br><sub>فقاعات ونغمات · Bubbles and tones</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/03-animals.png" width="440" alt="Animal sounds"><br><sub>أصوات الحيوانات · Animal sounds</sub></td><td align="center"><img src="docs/screenshots/04-colors.png" width="440" alt="Colours and shapes"><br><sub>ألوان وأشكال · Colours and shapes</sub></td></tr>
+<tr><td align="center"><img src="docs/screenshots/05-mobile.png" width="440" alt="Mobile view"><br><sub>على الموبايل · Mobile view</sub></td><td></td></tr>
+</table>
+
+<div dir="rtl">
+
+## المزايا
+
+- ستة أنشطة تعليمية بسيطة
+- واجهة كبيرة وأزرار مناسبة للأطفال
+- أصوات ونغمات بدون ملفات خارجية
+- يعمل أوفلاين كتطبيق ويب تقدمي
+- بدون حساب وبدون إعلانات وبدون تتبع
+- عربي/إنجليزي
+
+</div>
+
+## Features
+
+- Six simple learning activities
+- A large interface with child-sized buttons
+- Sounds and tones with no external files
+- Works offline as a PWA
+- No account, no ads, no tracking
+- Arabic/English
+
+<div dir="rtl">
+
+## التشغيل
+
+</div>
+
+```bash
+npm start        # http://localhost:8080
+# or open index.html directly
+```
+
+<div dir="rtl">
+
+مفيش أي مكتبات خارجية، فالتشغيل مباشر من الملف.
+
+</div>
+
+No external libraries, so the file runs as-is.
+
+## Tech stack
+
+HTML/CSS/JavaScript, PWA / Service Worker
 
 ---
 
-## العربية
+<div dir="rtl">
 
-### ما هو المشروع
+الملفات التنفيذية الجاهزة (APK / HTML مبني / ZIP) تُطلب من صاحب المشروع.
 
-تطبيق ويب تعليمي للأطفال أقل من ثلاث سنوات: حيوانات، كلمات، أغاني، وحكايات، بواجهة كبيرة وبسيطة وأصوات. تطبيق ويب تقدمي يشتغل في المتصفح بدون سيرفر.
-
-الصورة اللي فوق من التشغيل الفعلي في Chrome: شاشة البداية «لعب وتعلم».
-
-### اللي بيعمل
-
-- شاشة بداية بمداخل الأنشطة، وأزرار كبيرة مناسبة للأطفال.
-- محتوى في `src/data/`: حيوانات (`animals.js`)، كلمات (`words.js`)، أغاني (`songs.js`)، وحكايات (`stories.js`).
-- أصوات عبر `src/audio.js`، وعربي وإنجليزي عبر `src/i18n.js`.
-- تطبيق ويب تقدمي (`manifest.webmanifest`) بأيقونات جاهزة.
-
-### التشغيل
-
-```bash
-python3 -m http.server 8080     # ثم افتح http://localhost:8080/index.html
-node tools/serve.mjs 8080       # خادم المشروع (بيرفض طلبات المتصفح في وضع معين)
-npm run check                   # فحص
-```
-
-أو افتح `index.html` في المتصفح مباشرة.
-
-### اللي اتجرّب واللي ما اتجرّبش
-
-اتجرّب هنا في 12 ديسمبر 2026:
-
-- خدمت المشروع بخادم محلي وفتحت `index.html` في Chrome headless وصورته. الصورة فوق من التشغيل الفعلي.
-- خادم المشروع `tools/serve.mjs` رد على الطلب برسالة `browser requests are not allowed` في وضع التشغيل ده، فاستخدمت خادمًا محليًا عاديًا للتصوير.
-
-ما اتجرّبش:
-
-- ما اتجرّبش على موبايل أو تابلت حقيقي، ولا مع طفل.
-- الأصوات ما اتسمعتش في الجلسة دي.
-- `npm run check` ما اتشغّلش.
-
-### الملفات الجاهزة على Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `play-and-learn-v1.0.0.zip` نسخة كاملة
-
----
-
-## English
-
-### What this is
-
-A learning web app for children under three: animals, words, songs and stories, with a large simple interface and sound. It is a progressive web app that runs in the browser with no server.
-
-The image above is a real run in Chrome: the home screen.
-
-### What works
-
-- A home screen with the activity entries and large buttons suited to small children.
-- Content in `src/data/`: animals (`animals.js`), words (`words.js`), songs (`songs.js`) and stories (`stories.js`).
-- Audio through `src/audio.js`, and Arabic and English through `src/i18n.js`.
-- A progressive web app (`manifest.webmanifest`) with ready icons.
-
-### How to run
-
-```bash
-python3 -m http.server 8080     # then open http://localhost:8080/index.html
-node tools/serve.mjs 8080       # the project server (refuses browser requests in some modes)
-npm run check                   # checks
-```
-
-Or open `index.html` directly in a browser.
-
-### What was tested and what was not
-
-Tested here on December 12, 2026:
-
-- Served the project from a local server, opened `index.html` in headless Chrome and captured it. The image above is that run.
-- The project's own `tools/serve.mjs` answered with `browser requests are not allowed` in this mode, so a plain local server was used for the screenshot.
-
-Not tested:
-
-- Not tested on a real phone or tablet, and not with a child.
-- The audio was not listened to in this session.
-- `npm run check` was not run.
-
-### Files on Drive
-
-Packaged builds and binaries are available from the project owner.
-
-- `play-and-learn-v1.0.0.zip`: the full build
+</div>
